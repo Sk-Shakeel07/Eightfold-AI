@@ -20,4 +20,15 @@ A deterministic and explainable data transformation pipeline that consolidates c
 3. Run the pipeline:
    ```bash
    python main.py
-   ```
+4. Specify a configuration file and output location:
+
+   ```bash
+   python main.py --config config/default_config.json --output-file default_output.json
+
+5. Generate a custom output:
+
+   ```bash
+   python main.py --config config/custom_config.json --output-file custom_output.json
+
+---
+
