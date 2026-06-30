@@ -1,0 +1,183 @@
+[
+  {
+    "full_name": "John A Smith",
+    "primary_email": "john.smith@gmail.com",
+    "phone": "+15551234567",
+    "skills": [
+      {
+        "name": "JavaScript",
+        "confidence": 0.7,
+        "sources": [
+          "ATS"
+        ]
+      },
+      {
+        "name": "AWS",
+        "confidence": 0.7,
+        "sources": [
+          "ATS"
+        ]
+      },
+      {
+        "name": "Python",
+        "confidence": 0.7,
+        "sources": [
+          "ATS"
+        ]
+      }
+    ],
+    "overall_confidence": 0.9,
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "ATS",
+        "method": "json_parser"
+      },
+      {
+        "field": "emails",
+        "source": "ATS",
+        "method": "json_parser"
+      },
+      {
+        "field": "phones",
+        "source": "ATS",
+        "method": "json_parser"
+      },
+      {
+        "field": "location",
+        "source": "ATS",
+        "method": "json_parser"
+      },
+      {
+        "field": "skills",
+        "source": "ATS",
+        "method": "json_parser"
+      },
+      {
+        "field": "links",
+        "source": "ATS",
+        "method": "json_parser"
+      }
+    ]
+  },
+  {
+    "full_name": "John Smith",
+    "primary_email": "john@google.com",
+    "phone": "+15551234567",
+    "skills": [
+      {
+        "name": "JavaScript",
+        "confidence": 0.7,
+        "sources": [
+          "CSV"
+        ]
+      },
+      {
+        "name": "Python",
+        "confidence": 0.7,
+        "sources": [
+          "CSV"
+        ]
+      },
+      {
+        "name": "Docker",
+        "confidence": 0.7,
+        "sources": [
+          "CSV"
+        ]
+      }
+    ],
+    "overall_confidence": 0.91,
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "GitHub",
+        "method": "api"
+      },
+      {
+        "field": "headline",
+        "source": "GitHub",
+        "method": "api"
+      },
+      {
+        "field": "location",
+        "source": "GitHub",
+        "method": "api"
+      },
+      {
+        "field": "links",
+        "source": "GitHub",
+        "method": "api"
+      },
+      {
+        "field": "emails",
+        "source": "GitHub",
+        "method": "api"
+      },
+      {
+        "field": "phones",
+        "source": "CSV",
+        "method": "csv_parser"
+      },
+      {
+        "field": "skills",
+        "source": "CSV",
+        "method": "csv_parser"
+      },
+      {
+        "field": "experience",
+        "source": "CSV",
+        "method": "csv_parser"
+      }
+    ]
+  },
+  {
+    "full_name": "Jane Doe",
+    "primary_email": "jane.doe@example.com",
+    "phone": "+15559876543",
+    "skills": [
+      {
+        "name": "Java",
+        "confidence": 0.7,
+        "sources": [
+          "CSV"
+        ]
+      },
+      {
+        "name": "Spring",
+        "confidence": 0.7,
+        "sources": [
+          "CSV"
+        ]
+      }
+    ],
+    "overall_confidence": 0.85,
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "CSV",
+        "method": "csv_parser"
+      },
+      {
+        "field": "emails",
+        "source": "CSV",
+        "method": "csv_parser"
+      },
+      {
+        "field": "phones",
+        "source": "CSV",
+        "method": "csv_parser"
+      },
+      {
+        "field": "skills",
+        "source": "CSV",
+        "method": "csv_parser"
+      },
+      {
+        "field": "experience",
+        "source": "CSV",
+        "method": "csv_parser"
+      }
+    ]
+  }
+]

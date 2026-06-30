@@ -1,0 +1,5 @@
+pandas==2.2.1
+pdfplumber==0.11.0
+phonenumbers==8.13.34
+jsonschema==4.21.1
+pytest==8.1.1

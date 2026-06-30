@@ -1,0 +1,9 @@
+{
+  "login": "johnsmith123",
+  "name": "John Smith",
+  "email": "john@google.com",
+  "blog": "https://johnsmith.dev",
+  "location": "Seattle",
+  "bio": "Senior Backend Engineer",
+  "html_url": "https://github.com/johnsmith123"
+}

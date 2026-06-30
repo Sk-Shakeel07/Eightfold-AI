@@ -1,0 +1,12 @@
+{
+  "candidates": [
+    {
+      "CandidateName": "John A Smith",
+      "CandidateEmail": "john.smith@gmail.com",
+      "CandidatePhone": "+1 555 123 4567",
+      "CandidateLocation": "Seattle, WA, US",
+      "CandidateSkills": ["Javascript", "AWS", "Python"],
+      "CandidateLinkedIn": "https://linkedin.com/in/johnsmith"
+    }
+  ]
+}

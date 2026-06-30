@@ -1,0 +1,253 @@
+[
+  {
+    "candidate_id": "ats_0",
+    "full_name": "John A Smith",
+    "emails": [
+      "john.smith@gmail.com"
+    ],
+    "phones": [
+      "+1 555 123 4567"
+    ],
+    "location": {
+      "city": "Seattle",
+      "region": "WA",
+      "country": "US"
+    },
+    "links": {
+      "linkedin": "https://linkedin.com/in/johnsmith",
+      "github": "",
+      "portfolio": "",
+      "other": []
+    },
+    "headline": null,
+    "years_experience": null,
+    "skills": [
+      {
+        "name": "Javascript",
+        "sources": [
+          "ATS"
+        ]
+      },
+      {
+        "name": "AWS",
+        "sources": [
+          "ATS"
+        ]
+      },
+      {
+        "name": "Python",
+        "sources": [
+          "ATS"
+        ]
+      }
+    ],
+    "experience": [],
+    "education": [],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "ATS",
+        "method": "json_parser"
+      },
+      {
+        "field": "emails",
+        "source": "ATS",
+        "method": "json_parser"
+      },
+      {
+        "field": "phones",
+        "source": "ATS",
+        "method": "json_parser"
+      },
+      {
+        "field": "location",
+        "source": "ATS",
+        "method": "json_parser"
+      },
+      {
+        "field": "skills",
+        "source": "ATS",
+        "method": "json_parser"
+      },
+      {
+        "field": "links",
+        "source": "ATS",
+        "method": "json_parser"
+      }
+    ],
+    "overall_confidence": 0.9
+  },
+  {
+    "candidate_id": "github_johnsmith123_csv_0",
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "GitHub",
+        "method": "api"
+      },
+      {
+        "field": "headline",
+        "source": "GitHub",
+        "method": "api"
+      },
+      {
+        "field": "location",
+        "source": "GitHub",
+        "method": "api"
+      },
+      {
+        "field": "links",
+        "source": "GitHub",
+        "method": "api"
+      },
+      {
+        "field": "emails",
+        "source": "GitHub",
+        "method": "api"
+      },
+      {
+        "field": "phones",
+        "source": "CSV",
+        "method": "csv_parser"
+      },
+      {
+        "field": "skills",
+        "source": "CSV",
+        "method": "csv_parser"
+      },
+      {
+        "field": "experience",
+        "source": "CSV",
+        "method": "csv_parser"
+      }
+    ],
+    "location": {
+      "region": "",
+      "city": "Seattle",
+      "country": ""
+    },
+    "links": {
+      "github": "https://github.com/johnsmith123",
+      "portfolio": "https://johnsmith.dev",
+      "linkedin": ""
+    },
+    "full_name": "John Smith",
+    "headline": "Senior Backend Engineer",
+    "years_experience": null,
+    "emails": [
+      "john@google.com"
+    ],
+    "phones": [
+      "(555) 123-4567"
+    ],
+    "skills": [
+      {
+        "name": "JS",
+        "confidence": 0.7,
+        "sources": [
+          "CSV"
+        ]
+      },
+      {
+        "name": "Python",
+        "confidence": 0.7,
+        "sources": [
+          "CSV"
+        ]
+      },
+      {
+        "name": "Docker",
+        "confidence": 0.7,
+        "sources": [
+          "CSV"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "Amazon",
+        "title": "",
+        "start": "",
+        "end": "",
+        "summary": ""
+      }
+    ],
+    "education": [],
+    "overall_confidence": 0.91
+  },
+  {
+    "candidate_id": "csv_1",
+    "full_name": "Jane Doe",
+    "emails": [
+      "jane.doe@example.com"
+    ],
+    "phones": [
+      "5559876543"
+    ],
+    "location": {
+      "city": "",
+      "region": "",
+      "country": ""
+    },
+    "links": {
+      "linkedin": "",
+      "github": "",
+      "portfolio": "",
+      "other": []
+    },
+    "headline": null,
+    "years_experience": null,
+    "skills": [
+      {
+        "name": "Java",
+        "sources": [
+          "CSV"
+        ]
+      },
+      {
+        "name": "Spring",
+        "sources": [
+          "CSV"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "Microsoft",
+        "title": "",
+        "start": "",
+        "end": "",
+        "summary": ""
+      }
+    ],
+    "education": [],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "CSV",
+        "method": "csv_parser"
+      },
+      {
+        "field": "emails",
+        "source": "CSV",
+        "method": "csv_parser"
+      },
+      {
+        "field": "phones",
+        "source": "CSV",
+        "method": "csv_parser"
+      },
+      {
+        "field": "skills",
+        "source": "CSV",
+        "method": "csv_parser"
+      },
+      {
+        "field": "experience",
+        "source": "CSV",
+        "method": "csv_parser"
+      }
+    ],
+    "overall_confidence": 0.85
+  }
+]
